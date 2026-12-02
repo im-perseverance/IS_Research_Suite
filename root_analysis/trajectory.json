@@ -130,5 +130,17 @@
     "top_yield": 0.0003730604006216654,
     "top_div": 0.04113832488656044,
     "top_take": 0.0
+  },
+  {
+    "date": "2026-12-02",
+    "block": 9633486,
+    "active_validators": 8,
+    "ghost_validators": 41,
+    "top_validator_uid": 8,
+    "top_validator_hotkey": "5FnGPRV7fQSWjHo8Q3Bgrn7GzciQKJKUitv9WCwqTzZKMVZZ",
+    "top_validator_name": "",
+    "top_yield": 0.0003945084577932316,
+    "top_div": 0.04113832488656044,
+    "top_take": 0.0
   }
 ]
