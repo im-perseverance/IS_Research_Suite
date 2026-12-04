@@ -5,34 +5,34 @@
   "displaced_subnet": "FlameWire",
   "owner_hotkey": "5G9ZvMXQEecYs8eA4xQ6Mrb9BHPQWs2g7u2RR6UXxrWQceZW",
   "generated_by": "Intelligence Sovereignty Research Suite | @perseverance",
-  "snapshots_count": 198,
+  "snapshots_count": 199,
   "first_snapshot": "2026-04-15",
-  "latest_snapshot": "2026-12-03",
+  "latest_snapshot": "2026-12-04",
   "summary": {
-    "days_tracked": 198,
+    "days_tracked": 199,
     "first_date": "2026-04-15",
-    "latest_date": "2026-12-03",
+    "latest_date": "2026-12-04",
     "first_day": 33,
-    "latest_day": 265,
+    "latest_day": 266,
     "price_first": 0.07187856,
-    "price_latest": 0.00918343,
-    "price_min": 0.00910914,
+    "price_latest": 0.00906788,
+    "price_min": 0.00906788,
     "price_max": 0.07187856,
-    "price_change_total_pct": -87.22,
+    "price_change_total_pct": -87.38,
     "tao_reserves_first": 2016.0477,
-    "tao_reserves_latest": 9990.1051,
+    "tao_reserves_latest": 9941.8357,
     "tao_reserves_min": 1944.0084,
     "tao_reserves_max": 12915.9585,
-    "tao_reserves_net_change": 7974.0574,
+    "tao_reserves_net_change": 7925.788,
     "total_stake_first": 863805.69,
-    "total_stake_latest": 1835535.71,
+    "total_stake_latest": 1835637.21,
     "total_stake_max": 1839295.66,
     "n_active_first": 4,
-    "n_active_latest": 4,
+    "n_active_latest": 5,
     "n_active_max": 28,
     "combined_apy_min": -74.7097,
     "combined_apy_max": 861.7074,
-    "combined_apy_latest": 0.3758,
+    "combined_apy_latest": -6.0049,
     "structural_events": [
       {
         "date": "2026-04-16",
@@ -858,6 +858,11 @@
         "date": "2026-12-03",
         "day": 265,
         "event": "-2 UID(s) exited \u2014 miner churn"
+      },
+      {
+        "date": "2026-12-04",
+        "day": 266,
+        "event": "+1 new active UID(s) \u2014 miners entering"
       }
     ],
     "concentration_history": [
@@ -1848,6 +1853,11 @@
       },
       {
         "date": "2026-12-03",
+        "uid_concentration": "HIGH RISK",
+        "ck_concentration": "HIGH RISK"
+      },
+      {
+        "date": "2026-12-04",
         "uid_concentration": "HIGH RISK",
         "ck_concentration": "HIGH RISK"
       }
@@ -3040,6 +3050,12 @@
         "aligned": 3,
         "partial": 0,
         "misaligned": 0
+      },
+      {
+        "date": "2026-12-04",
+        "aligned": 3,
+        "partial": 0,
+        "misaligned": 0
       }
     ],
     "owner_stake_history": [
@@ -4030,6 +4046,11 @@
       },
       {
         "date": "2026-12-03",
+        "owner_uid": null,
+        "owner_stake_pct": 0.0
+      },
+      {
+        "date": "2026-12-04",
         "owner_uid": null,
         "owner_stake_pct": 0.0
       }
@@ -15023,6 +15044,62 @@
       },
       "annotations": [
         "-2 UID(s) exited \u2014 miner churn"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "day": 266,
+      "timestamp": "2026-12-04 20:01:56 UTC",
+      "block": 9650860,
+      "tao_reserves": 9941.8357,
+      "alpha_reserves": 1096379.12,
+      "alpha_out": 1353131.29,
+      "price": 0.00906788,
+      "moving_price": 0.0091159,
+      "momentum_pct": -0.5267,
+      "emission_per_block": 0.001421,
+      "emission_apy": 0.2033,
+      "price_apy": -6.2082,
+      "combined_apy": -6.0049,
+      "genesis_momentum_clamped": false,
+      "n_uids": 256,
+      "n_active": 5,
+      "n_validators": 3,
+      "total_stake": 1835637.21,
+      "uid_top1_pct": 0.843679,
+      "uid_top3_pct": 0.999741,
+      "uid_top5_pct": 1.0,
+      "uid_concentration": "HIGH RISK",
+      "ck_top1_pct": 0.855609,
+      "ck_top3_pct": 0.916387,
+      "ck_top5_pct": 0.949385,
+      "ck_concentration": "HIGH RISK",
+      "yuma_aligned": 3,
+      "yuma_partial": 0,
+      "yuma_misaligned": 0,
+      "owner_uid": null,
+      "owner_stake": 0.0,
+      "owner_stake_pct": 0.0,
+      "deltas": {
+        "tao_reserves": -48.269376,
+        "alpha_out": 2066.483696,
+        "price": -0.000116,
+        "momentum_pct": -0.526044,
+        "total_stake": 101.495566,
+        "n_active": 1,
+        "uid_top1_pct": 0.00094,
+        "emission_apy": -0.181042,
+        "combined_apy": -6.380748,
+        "owner_stake_pct": null
+      },
+      "pct_changes": {
+        "tao_reserves": -0.4832,
+        "price": -1.2582,
+        "total_stake": 0.0055,
+        "alpha_out": 0.153
+      },
+      "annotations": [
+        "+1 new active UID(s) \u2014 miners entering"
       ]
     }
   ]
