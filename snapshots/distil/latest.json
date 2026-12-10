@@ -2,33 +2,33 @@
   "subnet_name": "distil",
   "netuid": 97,
   "genesis_date": "2026-03-13",
-  "days_since_genesis": 270,
+  "days_since_genesis": 272,
   "owner_hotkey": "5G9ZvMXQEecYs8eA4xQ6Mrb9BHPQWs2g7u2RR6UXxrWQceZW",
   "displaced_subnet": "FlameWire",
-  "block": 9680474,
-  "timestamp": "2026-12-08 22:45:07 UTC",
-  "tao_reserves": 9879.479606277,
-  "alpha_reserves": 1110762.727939059,
-  "alpha_out": 1371818.19195275,
-  "price": 0.008894324,
-  "moving_price": 0.008933958830311894,
-  "momentum_pct": -0.4436424105450058,
+  "block": 9688622,
+  "timestamp": "2026-12-10 01:54:44 UTC",
+  "tao_reserves": 9883.244483701,
+  "alpha_reserves": 1115057.333364004,
+  "alpha_out": 1377919.203025976,
+  "price": 0.008863445,
+  "moving_price": 0.008891334291547537,
+  "momentum_pct": -0.31366823733137816,
   "genesis_momentum_clamped": false,
-  "emission_per_block": 0.002578131,
-  "emission_apy": 0.3652391452450305,
-  "price_apy": -5.254940391503449,
-  "combined_apy": -4.889701246258419,
+  "emission_per_block": 0.002560665,
+  "emission_apy": 0.3620655197669871,
+  "price_apy": -3.7445859083736766,
+  "combined_apy": -3.3825203886066895,
   "n_uids": 256,
-  "n_active": 4,
+  "n_active": 9,
   "n_validators": 3,
-  "total_stake": 1854038.9125061035,
-  "uid_top1_pct": 0.8450340440170466,
-  "uid_top3_pct": 0.9997650534715505,
-  "uid_top5_pct": 1.0,
+  "total_stake": 1857621.5070495605,
+  "uid_top1_pct": 0.8448745447035393,
+  "uid_top3_pct": 0.9992965197628519,
+  "uid_top5_pct": 0.9996376010884606,
   "uid_concentration": "HIGH RISK",
-  "ck_top1_pct": 0.8566510899404585,
-  "ck_top3_pct": 0.915371414430256,
-  "ck_top5_pct": 0.9480432470374943,
+  "ck_top1_pct": 0.8554325083875138,
+  "ck_top3_pct": 0.9138576867495654,
+  "ck_top5_pct": 0.9463881025804742,
   "ck_concentration": "HIGH RISK",
   "owner_uid": null,
   "owner_stake": 0.0,
@@ -41,12 +41,12 @@
       "uid": 0,
       "hotkey": "5EvHrbHz8rT8DrWazxFhzfMsmscFtPE3qhRDeY4ggKZrBcxZ",
       "hotkey_short": "5EvHrbHz...",
-      "stake": 1566726.0,
-      "stake_pct": 0.8450340440170466,
+      "stake": 1569457.125,
+      "stake_pct": 0.8448745447035393,
       "tv": 0.9999847412109375,
       "alignment": "\u2705 ALIGNED",
       "take": 0.179995422293431,
-      "dividends": 0.845120906829834,
+      "dividends": 0.845426082611084,
       "incentive": 0.0,
       "is_owner": false
     },
@@ -54,12 +54,12 @@
       "uid": 28,
       "hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
       "hotkey_short": "5E2LP6En...",
-      "stake": 259174.953125,
-      "stake_pct": 0.1397893816450019,
+      "stake": 259110.171875,
+      "stake_pct": 0.13948491169578553,
       "tv": 0.9999847412109375,
       "alignment": "\u2705 ALIGNED",
       "take": 0.0,
-      "dividends": 0.13992522656917572,
+      "dividends": 0.13962005078792572,
       "incentive": 0.0,
       "is_owner": false
     },
@@ -67,8 +67,8 @@
       "uid": 219,
       "hotkey": "5G9hfkx9wGB1CLMT9WXkpHSAiYzjZb5o1Boyq4KAdDhjwrc5",
       "hotkey_short": "5G9hfkx9...",
-      "stake": 27702.359375,
-      "stake_pct": 0.014941627809501978,
+      "stake": 27747.41015625,
+      "stake_pct": 0.014937063363527106,
       "tv": 0.9999847412109375,
       "alignment": "\u2705 ALIGNED",
       "take": 0.009994659342336155,
@@ -80,19 +80,39 @@
   "top_stakers": [
     {
       "uid": 0,
-      "stake": 1566726.0
+      "stake": 1569457.125
     },
     {
       "uid": 28,
-      "stake": 259174.953125
+      "stake": 259110.171875
     },
     {
       "uid": 219,
-      "stake": 27702.359375
+      "stake": 27747.41015625
     },
     {
-      "uid": 65,
-      "stake": 435.6000061035156
+      "uid": 88,
+      "stake": 356.3999938964844
+    },
+    {
+      "uid": 86,
+      "stake": 277.20001220703125
+    },
+    {
+      "uid": 100,
+      "stake": 237.60000610351562
+    },
+    {
+      "uid": 101,
+      "stake": 237.60000610351562
+    },
+    {
+      "uid": 21,
+      "stake": 118.80000305175781
+    },
+    {
+      "uid": 227,
+      "stake": 79.19999694824219
     }
   ]
 }
