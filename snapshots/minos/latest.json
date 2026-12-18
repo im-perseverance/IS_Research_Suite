@@ -1,28 +1,28 @@
 {
-  "block": 9743801,
-  "timestamp": "2026-12-17 17:54:31 UTC",
+  "block": 9750940,
+  "timestamp": "2026-12-18 17:42:15 UTC",
   "netuid": 107,
-  "tao_reserves": 18623.633881274,
-  "alpha_reserves": 893579.178874586,
-  "alpha_out": 2012944.843401,
-  "price": 0.020841634,
-  "moving_price": 0.021164657082408667,
-  "momentum_pct": -1.5262382052821022,
-  "emission_per_block": 0.0054131,
-  "emission_apy": 0.6972431799168738,
-  "price_apy": -16.951014548494236,
-  "combined_apy": -16.25377136857736,
+  "tao_reserves": 18805.341961922,
+  "alpha_reserves": 887657.238332168,
+  "alpha_out": 2027140.925188758,
+  "price": 0.021185383,
+  "moving_price": 0.020836164243519306,
+  "momentum_pct": 1.6760222870162407,
+  "emission_per_block": 0.005511133,
+  "emission_apy": 0.7042769364792567,
+  "price_apy": 22.61253861292176,
+  "combined_apy": 23.316815549401017,
   "n_uids": 100,
-  "n_active": 50,
+  "n_active": 49,
   "n_validators": 10,
-  "total_stake": 2039267.6153384529,
-  "uid_top1_pct": 0.7056999234311647,
-  "uid_top3_pct": 0.9191775755184057,
-  "uid_top5_pct": 0.9706758300223004,
+  "total_stake": 2055471.9322491374,
+  "uid_top1_pct": 0.7035803322391034,
+  "uid_top3_pct": 0.9198135512515673,
+  "uid_top5_pct": 0.9710290724925016,
   "uid_concentration": "HIGH RISK",
-  "ck_top1_pct": 0.7028253146184534,
-  "ck_top3_pct": 0.777211334848505,
-  "ck_top5_pct": 0.826831455642078,
+  "ck_top1_pct": 0.7024873690232619,
+  "ck_top3_pct": 0.7767581282885997,
+  "ck_top5_pct": 0.8262187542646287,
   "ck_concentration": "HIGH RISK",
   "yuma_aligned": 8,
   "yuma_partial": 0,
@@ -32,80 +32,80 @@
       "uid": 0,
       "hotkey": "5E4WJ2tAZVDTRVvSFtR1jJqAX4CokgCt9JYmPzJMWDmUT3Ju",
       "hotkey_short": "5E4WJ2tA...",
-      "stake": 1439111.0,
-      "stake_pct": 0.7056999234311647,
+      "stake": 1446189.625,
+      "stake_pct": 0.7035803322391034,
       "tv": 0.999969482421875,
       "alignment": "\u2705 ALIGNED",
       "take": 0.179995422293431,
-      "dividends": 0.7109788656234741,
+      "dividends": 0.7101396322250366,
       "incentive": 0.0
     },
     {
       "uid": 7,
       "hotkey": "5E2VGq3H5MzFRFtWr4pbRve2CG3NyWmsnLRb6nocHmMB455V",
       "hotkey_short": "5E2VGq3H...",
-      "stake": 225114.140625,
-      "stake_pct": 0.1103897001706852,
+      "stake": 225753.421875,
+      "stake_pct": 0.10983045709993043,
       "tv": 0.999969482421875,
       "alignment": "\u2705 ALIGNED",
       "take": 0.179995422293431,
-      "dividends": 0.1118791475892067,
+      "dividends": 0.1112077534198761,
       "incentive": 0.0
     },
     {
       "uid": 4,
       "hotkey": "5CGKJv9qfyWkYKAJsG4zW6SrxLkBeRgRL9v5AYy4uQ6is1o7",
       "hotkey_short": "5CGKJv9q...",
-      "stake": 210223.921875,
-      "stake_pct": 0.10308795191655588,
+      "stake": 218707.890625,
+      "stake_pct": 0.10640276191253342,
       "tv": 0.999969482421875,
       "alignment": "\u2705 ALIGNED",
       "take": 0.179995422293431,
-      "dividends": 0.10395971685647964,
+      "dividends": 0.10643167793750763,
       "incentive": 0.0
     },
     {
       "uid": 33,
       "hotkey": "5CAQAgXxoU3NPo1YG5VQKz4Ackh7goNx3TvPD9A6LoqA7FmJ",
       "hotkey_short": "5CAQAgXx...",
-      "stake": 71481.4375,
-      "stake_pct": 0.03505250461604392,
+      "stake": 71611.53125,
+      "stake_pct": 0.034839459554984666,
       "tv": 0.999969482421875,
       "alignment": "\u2705 ALIGNED",
       "take": 0.0899977111467155,
-      "dividends": 0.03537041321396828,
+      "dividends": 0.03529411926865578,
       "incentive": 0.0
     },
     {
       "uid": 31,
       "hotkey": "5DZStHLC5VpuPKJ1XeAnsAB8hNL1Gkno2uzEGFeFT3WSL1o7",
       "hotkey_short": "5DZStHLC...",
-      "stake": 33537.28515625,
-      "stake_pct": 0.016445749887850736,
+      "stake": 33660.53515625,
+      "stake_pct": 0.016376061685949652,
       "tv": 0.8999770879745483,
       "alignment": "\u2705 ALIGNED",
       "take": 0.179995422293431,
-      "dividends": 0.014694438315927982,
+      "dividends": 0.013946746475994587,
       "incentive": 0.0
     },
     {
       "uid": 50,
       "hotkey": "5EqgN8pHPoDeSpttybduYaMGannrZFcYDQjwMRDZK74wtg7U",
       "hotkey_short": "5EqgN8pH...",
-      "stake": 29410.568359375,
-      "stake_pct": 0.01442212299070605,
+      "stake": 29449.724609375,
+      "stake_pct": 0.014327475917975944,
       "tv": 0.999969482421875,
       "alignment": "\u2705 ALIGNED",
       "take": 0.179995422293431,
-      "dividends": 0.01441977545619011,
+      "dividends": 0.014435035176575184,
       "incentive": 0.0
     },
     {
       "uid": 58,
       "hotkey": "5EAdPk767CtE8HhjhjAUNtLzd8vNm9Nm6fq9h3PGSL2VpYDc",
       "hotkey_short": "5EAdPk76...",
-      "stake": 10971.994140625,
-      "stake_pct": 0.005380360114630664,
+      "stake": 10991.65234375,
+      "stake_pct": 0.005347507874613846,
       "tv": 0.8999770879745483,
       "alignment": "\u2705 ALIGNED",
       "take": 0.0899977111467155,
@@ -116,8 +116,8 @@
       "uid": 21,
       "hotkey": "5HNbdVqdpaNLnN8ee7btMR1dgvUSPN8nTTMAPLUZVEQwJY7c",
       "hotkey_short": "5HNbdVqd...",
-      "stake": 8159.8876953125,
-      "stake_pct": 0.004001381493011265,
+      "stake": 8407.9814453125,
+      "stake_pct": 0.004090535761348161,
       "tv": 0.0,
       "alignment": "\u274c MISALIGNED",
       "take": 0.179995422293431,
@@ -128,87 +128,87 @@
       "uid": 2,
       "hotkey": "5G9hfkx9wGB1CLMT9WXkpHSAiYzjZb5o1Boyq4KAdDhjwrc5",
       "hotkey_short": "5G9hfkx9...",
-      "stake": 5763.65234375,
-      "stake_pct": 0.002826334464588366,
+      "stake": 5754.87255859375,
+      "stake_pct": 0.0027997816308280386,
       "tv": 0.999969482421875,
       "alignment": "\u2705 ALIGNED",
       "take": 0.009994659342336155,
-      "dividends": 0.0027466239407658577,
+      "dividends": 0.002685587853193283,
       "incentive": 0.0
     },
     {
       "uid": 43,
       "hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
       "hotkey_short": "5E2LP6En...",
-      "stake": 2964.436767578125,
-      "stake_pct": 0.0014536771659006235,
-      "tv": 0.2382543683052063,
+      "stake": 2972.676025390625,
+      "stake_pct": 0.00144622554983656,
+      "tv": 0.2220950573682785,
       "alignment": "\u274c MISALIGNED",
       "take": 0.0,
-      "dividends": 0.0009918364230543375,
+      "dividends": 0.0008850232698023319,
       "incentive": 0.0
     }
   ],
   "top_stakers": [
     {
       "uid": 0,
-      "stake": 1439111.0
+      "stake": 1446189.625
     },
     {
       "uid": 7,
-      "stake": 225114.140625
+      "stake": 225753.421875
     },
     {
       "uid": 4,
-      "stake": 210223.921875
+      "stake": 218707.890625
     },
     {
       "uid": 33,
-      "stake": 71481.4375
+      "stake": 71611.53125
     },
     {
       "uid": 31,
-      "stake": 33537.28515625
+      "stake": 33660.53515625
     },
     {
       "uid": 50,
-      "stake": 29410.568359375
+      "stake": 29449.724609375
     },
     {
       "uid": 58,
-      "stake": 10971.994140625
+      "stake": 10991.65234375
     },
     {
       "uid": 21,
-      "stake": 8159.8876953125
+      "stake": 8407.9814453125
     },
     {
       "uid": 2,
-      "stake": 5763.65234375
+      "stake": 5754.87255859375
     },
     {
       "uid": 43,
-      "stake": 2964.436767578125
-    },
-    {
-      "uid": 69,
-      "stake": 340.8623352050781
-    },
-    {
-      "uid": 6,
-      "stake": 333.88482666015625
-    },
-    {
-      "uid": 71,
-      "stake": 222.97152709960938
-    },
-    {
-      "uid": 73,
-      "stake": 213.66195678710938
+      "stake": 2972.676025390625
     },
     {
       "uid": 36,
-      "stake": 167.75001525878906
+      "stake": 302.7620544433594
+    },
+    {
+      "uid": 71,
+      "stake": 227.78721618652344
+    },
+    {
+      "uid": 18,
+      "stake": 219.26800537109375
+    },
+    {
+      "uid": 83,
+      "stake": 189.43052673339844
+    },
+    {
+      "uid": 69,
+      "stake": 116.49321746826172
     }
   ]
 }
