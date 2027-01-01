@@ -6457,5 +6457,41 @@
     },
     "recon_divergent": 122,
     "counter_coverage": 139
+  },
+  {
+    "date": "2027-01-01",
+    "block": 9851201,
+    "inflation_median_annual": 1.0428716762807648,
+    "inflation_mean_annual": 2.66247681115262,
+    "inflation_median_monthly": 0.08690597302339707,
+    "inflation_mean_monthly": 0.22187306759605166,
+    "inflation_min": -9.91829594275127,
+    "inflation_max": 30.907153175207664,
+    "inflation_count": 138,
+    "defence_median": 0.025244252581910345,
+    "defence_mean": 0.1654091743652072,
+    "defence_count": 138,
+    "total_burned": 177858.5743757366,
+    "subnets_active": 84,
+    "subnets_total": 147,
+    "ema_lag_traps": 0,
+    "flow_divergences": 0,
+    "total_recycled": 139792.91085537407,
+    "total_locked": 34754388.546498135,
+    "locked_subnets": 122,
+    "locked_float_ratio_median": 0.0587692975071264,
+    "commitment_matrix": {
+      "EXPOSED": 16,
+      "FORTRESS": 50,
+      "DORMITORY": 50,
+      "NEITHER": 22
+    },
+    "governance_flags": {
+      "TAKEOVER_IMMINENT": 0,
+      "TAKEOVER_WATCH": 0,
+      "UNDEFENDED_BURNER": 6
+    },
+    "recon_divergent": 74,
+    "counter_coverage": 138
   }
 ]
